@@ -1,0 +1,98 @@
+Programming and Computers
+1. What is Programming?
+Programming is the process of writing clear, ordered instructions that tell a computer what to do.
+
+Basic program flow:
+
+Input → Processing → Decision → Output
+2. What is a Computer?
+A computer is an electronic device that:
+- Accepts input.
+- Processes information.
+- Stores data.
+- Produces output.
+A computer follows instructions. It doesn't have human common sense.
+3. Hardware vs Software
+Hardware	Software
+Physical components	Programs and data
+Can be physically touched	Cannot be physically touched
+CPU, RAM, keyboard, SSD	Windows, WhatsApp, Chrome
+Hardware provides the physical components; software provides instructions and functionality.
+4. Four Important Computer Components
+Component	Full form / Meaning	Main function
+CPU	Central Processing Unit	Executes instructions
+RAM	Random Access Memory	Holds active programs and working data
+Storage	SSD / HDD	Stores files and applications
+OS	Operating System	Manages hardware and software resources
+Remember:
+- CPU = Processing
+- RAM = Working memory
+- Storage = Saved data
+- OS = Resource manager
+5. How an Application Opens
+1. User taps the application.
+2. Touchscreen detects the input.
+3. OS identifies the application.
+4. Required code and data load from storage into RAM.
+5. CPU executes instructions.
+6. Application displays on the screen.
+The OS manages memory and may remove background applications from RAM when necessary.
+6. Programs, Programmers and Bugs
+- Program: A set of instructions that performs a task.
+- Programmer: A person who creates and maintains programs.
+- Bug: A defect that causes incorrect or unexpected behaviour.
+- Debugging: Finding, fixing and testing bugs.
+Debugging process:
+
+Observe → Reproduce → Investigate → Fix → Test
+7. Binary and Programming Languages
+- Binary: Uses 0 and 1.
+- Machine Language: Low-level instructions understood directly by the CPU.
+- High-Level Language: Human-readable languages such as Java and Python.
+- Compiler: Translates source code into another form, such as machine code or bytecode.
+- Syntax: Rules for writing code.
+Programming languages make it easier for humans to communicate instructions to computers.
+8. Syntax vs Logic
+- Syntax: Rules for writing code.
+- Logic: Steps and reasoning used to solve a problem.
+Example:
+if (age >= 18) {
+    System.out.println("Eligible");
+}
+
+
+>= means greater than or equal to.
+
+Correct syntax does not guarantee correct logic.
+9. Abstraction
+Abstraction means hiding unnecessary internal implementation details and exposing only the required functionality.
+
+Example:
+int result = Math.max(10, 20);
+
+
+We use Math.max() without implementing its internal working ourselves.
+10. Common Programming Languages
+Language	Common applications
+Python	Automation, AI, data science
+Java	Backend, enterprise applications
+C	Operating systems, embedded systems
+C++	Games, performance-sensitive systems
+JavaScript	Websites, web applications
+Swift	Apple platforms
+Language choice depends on project requirements and available ecosystems.
+11. Programming in Everyday Technology
+Examples:
+- ATM
+- Food delivery applications
+- Traffic signals
+- Messaging applications
+Common pattern:
+
+Input → Processing / Decision → Output
+12. From Using Programs to Creating Programs
+The development journey:
+1. Use existing programs.
+2. Understand their logic.
+3. Write instructions.
+4. Build your own programs.
