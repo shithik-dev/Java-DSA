@@ -1,0 +1,39 @@
+1. Data Structures
+A way of organising and storing data efficiently.
+
+2. Algorithms
+A step-by-step procedure used to solve a problem.
+
+3. Logic vs Syntax
+- Logic: What steps are needed to solve a problem?
+- Syntax: How do we write those steps in a programming language?
+
+4. Pseudocode
+A simple, structured way of describing an algorithm without following a particular programming language's syntax.
+
+5. Important operators
+Operator	Meaning
+>	Greater than
+<	Less than
+==	Equal to
+>=	Greater than or equal to
+<=	Less than or equal to
+%	Remainder (MOD in pseudocode)
+6. IF-ELSE
+IF condition
+    DO THIS
+ELSE
+    DO THAT
+END IF
+
+
+7. Even/Odd
+IF N MOD 2 = 0
+    DISPLAY "Even"
+ELSE
+    DISPLAY "Odd"
+END IF
+
+
+8. Important learning principle
+Understand the problem → Develop logic → Write pseudocode → Convert into programming code.
